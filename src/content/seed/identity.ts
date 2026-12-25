@@ -232,7 +232,7 @@ export const seo: SeoSettings = {
     home: {
       title: "Premium vehicle detailing and ceramic coating",
       description:
-        "vantachile corrects and protects paint — multi-stage paint correction, multi-layer ceramic coating, interior restoration and maintenance plans, plus specialist coating for aircraft, marine, architectural glass and solar.",
+        "vantachile corrects and protects paint multi-stage paint correction, multi-layer ceramic coating, interior restoration and maintenance plans, plus specialist coating for aircraft, marine, architectural glass and solar.",
       ogImageText: "Premium detailing and ceramic coating",
     },
     about: {
@@ -261,7 +261,7 @@ export const seo: SeoSettings = {
     faq: {
       title: "Frequently asked questions",
       description:
-        "Straight answers on paint correction, ceramic coating lifespan, interior restoration, maintenance intervals — and on solar economics, aviation compliance and marine antifouling.",
+        "Straight answers on paint correction, ceramic coating lifespan, interior restoration, maintenance intervals and on solar economics, aviation compliance and marine antifouling.",
       ogImageText: "Straight answers",
     },
     contact: {
@@ -273,13 +273,13 @@ export const seo: SeoSettings = {
     quote: {
       title: "Get a quote",
       description:
-        "Send us your vehicle and what you want done — correction, coating, interior or a maintenance plan — and get a written quote back within one working day.",
+        "Send us your vehicle and what you want done correction, coating, interior or a maintenance plan and get a written quote back within one working day.",
       ogImageText: "A written quote in one day",
     },
     services: {
       title: "Services",
       description:
-        "Vehicle detailing, ceramic coating, paint correction, interior restoration and maintenance plans — plus specialist coating divisions for aviation, solar, marine and architectural glass.",
+        "Vehicle detailing, ceramic coating, paint correction, interior restoration and maintenance plans plus specialist coating divisions for aviation, solar, marine and architectural glass.",
       ogImageText: "What we protect",
     },
     journal: {
