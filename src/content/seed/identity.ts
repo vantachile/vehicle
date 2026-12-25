@@ -49,11 +49,11 @@ export const contact: ContactSettings = {
   phoneDisplay: "Telegram",
   whatsapp: "",
   whatsappMessage:
-    "Hi vantachile — I would like a quote. Here is what I need:",
+    "Hi vantachile I would like a quote. Here is what I need:",
   email: "",
   quotesEmail: "",
   responseTimeNote:
-    "Our team responds promptly to enquiries — usually the same working day.",
+    "Our team responds promptly to enquiries usually the same working day.",
   mobileServiceNote: "Message us on Telegram to arrange the work.",
   hours: [],
   socials: [],
@@ -71,7 +71,7 @@ export const navigation: NavigationSettings = {
           id: "automotive",
           label: "Vehicle Detailing",
           href: "/services/automotive-detailing",
-          description: "The full discipline — exterior, interior, engine bay and trim.",
+          description: "The full discipline exterior, interior, engine bay and trim.",
           motif: "sedan",
           flag: "Most booked",
         },
@@ -219,9 +219,9 @@ export const appearance: AppearanceSettings = {
 };
 
 export const seo: SeoSettings = {
-  siteUrl: "https://vantachile.github.io",
-  titleTemplate: "%s — vantachile",
-  defaultTitle: "vantachile — Premium vehicle detailing and ceramic coating",
+  siteUrl: "https://vantachile.github.io/vehicle",
+  titleTemplate: "%s vantachile",
+  defaultTitle: "vantachile",
   defaultDescription:
     "Premium vehicle detailing, multi-stage paint correction and ceramic coating. Interior restoration, maintenance plans, and specialist coating for aircraft, boats, architectural glass and solar arrays.",
   keywords: [],
