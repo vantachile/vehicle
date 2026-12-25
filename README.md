@@ -4,7 +4,7 @@
 
 # VANTACHILE
 
-### DETAILING · PAINT CORRECTION · SURFACE PROTECTION
+### DETAILING PAINT CORRECTION AND SURFACE PROTECTION
 
 **A premium digital showcase for measured surface care.**
 
