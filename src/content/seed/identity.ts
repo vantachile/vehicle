@@ -9,14 +9,14 @@ import type {
 } from "@/content/types";
 
 /* Business details below are taken from the company profile. The service-area
- * list is the one item that was not stated there — edit it in
+ * list is the one item that was not stated there edit it in
  * Portal → Business information if the coverage is different. */
 
 export const brand: BrandSettings = {
   name: "vantachile",
   nameLead: "vantachile",
   nameTrail: "",
-  tagline: "Premium vehicle detailing and ceramic coating",
+  tagline: "",
   positioningStatement: "Detailing and protective coatings: correct the surface first, then protect it.",
   descriptor: "Vehicle detailing · Ceramic coating · Paint correction",
 };
